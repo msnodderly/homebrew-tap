@@ -1,6 +1,6 @@
 cask "neonv" do
-  version "1.1.3"
-  sha256 "f509481001fa65fafc7d94ac475661aca205554f798b84228a62e62deaf97710"
+  version "1.1.4"
+  sha256 "c22134355bfdfc01f49431508a052374ff185446b12aa6cca356fd752eb287e0"
 
   url "https://github.com/msnodderly/neonv/releases/download/v#{version}/NeoNV-#{version}-macos-universal.dmg"
   name "NeoNV"
