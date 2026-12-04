@@ -3,28 +3,28 @@
 class Aglet < Formula
   desc "Terminal personal information manager inspired by Lotus Agenda"
   homepage "https://github.com/msnodderly/aglet"
-  version "0.2.0"
+  version "0.2.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-macos-aarch64.tar.gz"
-      sha256 "ff5e8c38c3a3bd278b9041be78ad7f95fda51740567900b88251bb70f8d95657"
+      sha256 "d60d8633592717f6af118fefa4d52288c3adb98dff8ba332ebf8bc9eef253d5f"
     end
     on_intel do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-macos-x86_64.tar.gz"
-      sha256 "d9775676567219911cc4911d3d380ddc253457b16b99b95a201499f6bf4a6893"
+      sha256 "332227c57094723eeb566ba803f172746814a332a05499069b96876f2640148d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-linux-x86_64.tar.gz"
-      sha256 "ed81de8e7fbe6b492b7b3301b7bc708233797b6d127d970efad2ff8b3b298cdc"
+      sha256 "005ae6adce855909fc59dc35568866a2e997b440696257fe04d8d667672aff80"
     end
     on_arm do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-linux-aarch64.tar.gz"
-      sha256 "189226e44f040a17038a5099ca3810ebbb076119b8816fb46d856c73fc2a4b86"
+      sha256 "0feba018ad8c0b135cb7ca014057efbd36d585b33f9d96fe066ab6330b028cb9"
     end
   end
 
