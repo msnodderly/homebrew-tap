@@ -3,28 +3,28 @@
 class Aglet < Formula
   desc "Terminal personal information manager inspired by Lotus Agenda"
   homepage "https://github.com/msnodderly/aglet"
-  version "0.3.0"
+  version "0.3.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-macos-aarch64.tar.gz"
-      sha256 "55573652483af78f545dee364c343da2e2b4ee76436df39e82132817c1eae836"
+      sha256 "89e365ca3402255776714ebaa94e048f962ea446cada4ceff655ab0cc3c2c103"
     end
     on_intel do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-macos-x86_64.tar.gz"
-      sha256 "ac9a8717cdd5e29aad8fb9be3e24c3d898612c9842875e976c2594a91c8eb061"
+      sha256 "a9dd4ce3ccc71d4998ec9e971066f478bc053dc0aa21262bf54cc1938724f9e9"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-linux-x86_64.tar.gz"
-      sha256 "2df4d3ef990faea6cdec8a7044a883e2419a489dcd21385a28aa1c02babaccf2"
+      sha256 "4c429bb192cec4ed93e0036b54750b472d496add1f23c833d03837981f85d87c"
     end
     on_arm do
       url "https://github.com/msnodderly/aglet/releases/download/v#{version}/aglet-#{version}-linux-aarch64.tar.gz"
-      sha256 "059ad14bc6078b74745a6f79a7c27dfc0a0f25c44de29578a316c0e4e21d568b"
+      sha256 "042b9e48897992141296b6b622620796b5bc9a1f567cf3ce65359c2ffba810a3"
     end
   end
 
